@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+docs/
+.claude/
+CLAUDE.md
+.forgehand/
